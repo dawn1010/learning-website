@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Env
+.env
+.env.local
+.env.*.local
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# 临时爬虫文件
+scripts/*-out.txt
+scripts/new-url.txt
+scripts/rename-*.mjs
+scripts/rename-*.bat
+
+# URL 列表(本地使用)
+scripts/*-urls.txt
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
